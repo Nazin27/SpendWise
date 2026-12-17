@@ -1,0 +1,8 @@
+{
+  "name": "CashMind",
+  "description": "Pay digitally. Spend consciously. Personal spending-awareness web application with community QR safety & UPI reputation, payment impact simulation, conscious budget tracking, and spending insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
